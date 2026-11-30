@@ -87,7 +87,7 @@
                                HorizontalAlignment="Left"
                                VerticalAlignment="Top"
                                Margin="65, 20, 0, 0"
-                               Height="40" />
+                               Height="20" />
                         <Button Content="-"
                                 HorizontalAlignment="Right"
                                 VerticalAlignment="Bottom"
