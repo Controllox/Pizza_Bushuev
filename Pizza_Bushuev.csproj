@@ -67,6 +67,9 @@
       <DependentUpon>App.xaml</DependentUpon>
       <SubType>Code</SubType>
     </Compile>
+    <Compile Include="Classes\DIsh.cs" />
+    <Compile Include="Classes\Ingredient.cs" />
+    <Compile Include="Classes\Sizes.cs" />
     <Compile Include="Layouts\Main.xaml.cs">
       <DependentUpon>Main.xaml</DependentUpon>
     </Compile>
