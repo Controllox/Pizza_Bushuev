@@ -15,6 +15,30 @@ namespace Pizza_Bushuev.Layouts
         public Main()
         {
             InitializeComponent();
+            dishs.Add(new Dish()
+            {
+                img = "img-1.png",
+                name = "Сливочная",
+                description = "Пицца - итальянское национальное блюдо в виде круглой открытой дрожжевой лепёшки",
+                ingredients = new List<Ingredient>() { 
+                    new Ingredient() {
+                        name = "Соус кунжутный"
+                    },
+                    new Ingredient() {
+                        name = "Сыр Моцаррела"
+                    },
+                    new Ingredient() {
+                        name = "Помидоры"
+                    }
+                },
+                sizes = new List<Sizes>()
+                {
+                    new Sizes { size = 25, price = 380, wes = 530 },
+                    new Sizes { size = 30, price = 760, wes = 560 },
+                    new Sizes { size = 40, price = 1210, wes = 730 },
+                }
+            });
+            CreatePizza();
         }
         public void CreatePizza()
         {
@@ -125,7 +149,7 @@ namespace Pizza_Bushuev.Layouts
                     Content = dishs[c].sizes[1].size + " см.",
                     HorizontalAlignment = HorizontalAlignment.Right,
                     VerticalAlignment = VerticalAlignment.Top,
-                    Margin = new Thickness(0, 10, 110, 0),
+                    Margin = new Thickness(0, 10, 60, 0),
                     Tag = c,
                     Width = 45,
                 };
@@ -134,7 +158,7 @@ namespace Pizza_Bushuev.Layouts
                     Content = dishs[c].sizes[2].size + " см.",
                     HorizontalAlignment = HorizontalAlignment.Right,
                     VerticalAlignment = VerticalAlignment.Top,
-                    Margin = new Thickness(0, 10, 110, 0),
+                    Margin = new Thickness(0, 10, 10, 0),
                     Tag = c,
                     Width = 45,
                 };
@@ -195,7 +219,7 @@ namespace Pizza_Bushuev.Layouts
                         if(int.Parse(count.Text) > 0)
                         {
                             count.Text = (int.Parse(count.Text) - 1).ToString();
-                            int index = int.Parse(minus.Tag as String);
+                            int index = int.Parse(minus.Tag.ToString());
                             dishs[index].sizes[dishs[index].activeSize].countOrder = int.Parse(count.Text);
                         }
                     }
@@ -207,7 +231,7 @@ namespace Pizza_Bushuev.Layouts
                         if (int.Parse(count.Text) < 15)
                         {
                             count.Text = (int.Parse(count.Text) + 1).ToString();
-                            int index = int.Parse(plus.Tag as String);
+                            int index = int.Parse(plus.Tag.ToString());
                             dishs[index].sizes[dishs[index].activeSize].countOrder = int.Parse(count.Text);
                         }
                     }

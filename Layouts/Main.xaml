@@ -71,7 +71,7 @@
             </Grid.Resources>
             <ScrollViewer Margin="10">
                 <StackPanel x:Name="parrent">
-                    <Grid Height="100" Background="#FFECECEC">
+                    <!--<Grid Height="100" Background="#FFECECEC">
                         <Image Source="/Image/icon.png"
                                HorizontalAlignment="Left"
                                VerticalAlignment="Top"
@@ -138,7 +138,7 @@
                                   HorizontalAlignment="Right" VerticalAlignment="Bottom"
                                   Margin="0, 0, 130, 10"
                                   />
-                    </Grid>
+                    </Grid>-->
                 </StackPanel>
             </ScrollViewer>
         </Grid>
